@@ -4,7 +4,7 @@
 #include <stdlib.h>
 #include <stdbool.h>
 
-Player makeHumanPlayer() {
+Player makeHumanPlayer(void) {
   return (Player){"human", lambda (State s, const Hand h, const Hand hands[], const Hand discard, const unsigned handSizes[], TurnInfo turn, vector<Action> actions) -> unsigned {
       PlayerId p = turn.player;
       unsigned result;
