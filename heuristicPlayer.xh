@@ -6,6 +6,6 @@
 unsigned getPlayerHeuristicValue(State s, PlayerId p);
 int getHeuristicValue(State s, PlayerId p);
 
-Player makeHeuristicPlayer();
+Player makeHeuristicPlayer(void);
 
 #endif
