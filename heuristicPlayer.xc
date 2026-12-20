@@ -70,7 +70,7 @@ int getHeuristicValue(State s, PlayerId p) {
   }
 }
 
-Player makeHeuristicPlayer() {
+Player makeHeuristicPlayer(void) {
   return (Player){"heuristic", lambda (State s, const Hand h, const Hand hands[], const Hand discard, const unsigned handSizes[], TurnInfo turn, vector<Action> actions) -> unsigned {
       unsigned maxAction;
       int maxScore = INT_MIN;
